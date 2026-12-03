@@ -13,7 +13,7 @@
    docker-compose up -d
 ผลการทดสอบการทำงาน
 ภาพแสดงสถานะระบบตอนปกติ (Online)
-
+<img width="1919" height="1079" alt="serveronline" src="https://github.com/user-attachments/assets/6fe8f141-eeae-48b9-a555-62963eb59ff2" />
 
 ภาพแสดงสถานะระบบตอนจำลองการล่ม (Offline)
 <img width="1916" height="1075" alt="serveroffline" src="https://github.com/user-attachments/assets/71098f2f-6c5a-4b08-856e-6ff48df421be" />
