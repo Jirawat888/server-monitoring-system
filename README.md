@@ -16,3 +16,4 @@
 
 
 ภาพแสดงสถานะระบบตอนจำลองการล่ม (Offline)
+<img width="1916" height="1075" alt="serveroffline" src="https://github.com/user-attachments/assets/71098f2f-6c5a-4b08-856e-6ff48df421be" />
